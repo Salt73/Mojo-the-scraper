@@ -1,8 +1,22 @@
+# Virtual environments
 venv/
+.venv/
+env/
+
+# Python cache
 __pycache__/
-*.pyc
+*.py[cod]
+*$py.class
+
+# MOJO's stolen loot & exports
+mojo_loot/
+scheduled_*
 *.csv
 *.xlsx
 *.json
+
+# Editors & OS
 .vscode/
-scheduled_*
+.idea/
+.DS_Store
+Thumbs.db

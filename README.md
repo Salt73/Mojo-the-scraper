@@ -32,9 +32,10 @@
 ## 🎩 Features of Mojo، The scraper
 
 - 🐒 Paste any **website URL** and get **tabular data** as CSV or Excel.  
-- 😁 Handles **JavaScript pages** (via Selenium or Playwright) like a true mastermind.  
-- 📚 Extracts **text, links, and images** — no data is safe!  
-- 🔥 Schedule recurring scrapes (“Today, Townsville! Tomorrow, the WORLD!”).  
+- 😁 Handles **JavaScript pages** (via **Playwright** with automatic **Selenium** fallback) like a true mastermind.  
+- 📚 Extracts **tables, text, links, images, meta tags, JSON-LD, and custom CSS selectors** — no data is safe!  
+- 🔥 Schedule recurring scrapes into the **`mojo_loot/`** vault with one-click **Download Latest** (“Today, Townsville! Tomorrow, the WORLD!”).  
+- 🤖 **Polite villainy:** respects `robots.txt` (with an optional override toggle), automatic retries, and rate-limit delays.  
 - 🚦 **Built-in cleanup** removes pesky newlines and garbage columns.  
 - 📊 **Data preview & stats** so even villains can analyze their spoils.  
 
