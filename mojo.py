@@ -281,10 +281,14 @@ class AdvancedWebScraper:
 
     def extract_tables(self) -> List[pd.DataFrame]:
         """Extract all HTML tables from the page."""
-        try:
-            return pd.read_html(io.StringIO(str(self.html)))
-        except ValueError:
-            return []
+        for flavor in ("lxml", "bs4", "html5lib"):
+            try:
+                return pd.read_html(io.StringIO(str(self.html)), flavor=flavor)
+            except ValueError:
+                return []
+            except ImportError:
+                continue
+        return []
 
     def extract_links(self) -> pd.DataFrame:
         """Extract all links from the page."""
