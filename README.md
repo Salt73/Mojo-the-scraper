@@ -1,9 +1,9 @@
-<!-- ✨ MOJO THE SCRAPER ✨ -->
+<!--  MOJO THE SCRAPER  -->
 <p align="center">
   <img src="./img1.jfif" alt="Mojo Jojo Laughing" width="250">
 </p>
 
-<h1 align="center">🐵 MOJO the Scraper </h1>
+<h1 align="center"> MOJO the Scraper </h1>
 
 <p align="center">
   <i>“The great MOJO cannot be stopped! He will collect ALL THE DATA!”</i><br>
@@ -17,31 +17,31 @@
 
 ---
 
-## 🍌 Introducing the Evil Genius Himself
+## Introducing the Evil Genius Himself
 
 <p align="center">
   <img src="./img2.jfif" alt="Mojo Jojo Thinking" width="300">
 </p>
 
-**MOJO the Scraper** is your **banana-powered**, **villainously-simple** web scraping app  that turns any web page into tidy, exportable tables.
+**MOJO the Scraper**is your**banana-powered**,**villainously-simple**web scraping app  that turns any web page into tidy, exportable tables.
 
-💻 Built with **Streamlit**, powered by **pandas**, and sprinkled with Mojo Jojo’s *mad genius energy*, this tool makes data scraping fun, fast, and slightly evil.
-
----
-
-## 🎩 Features of Mojo، The scraper
-
-- 🐒 Paste any **website URL** and get **tabular data** as CSV or Excel.  
-- 😁 Handles **JavaScript pages** (via **Playwright** with automatic **Selenium** fallback) like a true mastermind.  
-- 📚 Extracts **tables, text, links, images, meta tags, JSON-LD, and custom CSS selectors** — no data is safe!  
-- 🔥 Schedule recurring scrapes into the **`mojo_loot/`** vault with one-click **Download Latest** (“Today, Townsville! Tomorrow, the WORLD!”).  
-- 🤖 **Polite villainy:** respects `robots.txt` (with an optional override toggle), automatic retries, and rate-limit delays.  
-- 🚦 **Built-in cleanup** removes pesky newlines and garbage columns.  
-- 📊 **Data preview & stats** so even villains can analyze their spoils.  
+ Built with**Streamlit**, powered by**pandas**, and sprinkled with Mojo Jojo’s *mad genius energy*, this tool makes data scraping fun, fast, and slightly evil.
 
 ---
 
-## 🛠️ Dependencies
+## Features of Mojo، The scraper
+
+- Paste any**website URL**and get**tabular data**as CSV or Excel.
+- Handles**JavaScript pages**(via**Playwright**with automatic**Selenium**fallback) like a true mastermind.
+- Extracts**tables, text, links, images, meta tags, JSON-LD, and custom CSS selectors**— no data is safe!
+- Schedule recurring scrapes into the**`mojo_loot/`**vault with one-click**Download Latest**(“Today, Townsville! Tomorrow, the WORLD!”).
+-**Polite villainy:**respects `robots.txt` (with an optional override toggle), automatic retries, and rate-limit delays.
+-**Built-in cleanup**removes pesky newlines and garbage columns.
+-**Data preview & stats**so even villains can analyze their spoils.
+
+---
+
+## Dependencies
 
 > “Mojo Jojo needs his tools! So too does this scraper!”
 
@@ -60,7 +60,7 @@ apscheduler
 plotly
 ```
 
-### 📦 Install everything at once:
+### Install everything at once:
 ```bash
 pip install streamlit pandas beautifulsoup4 requests openpyxl lxml selenium playwright apscheduler plotly
 playwright install chromium
@@ -68,7 +68,7 @@ playwright install chromium
 
 ---
 
-## ⚡ How to Summon MOJO
+## How to Summon MOJO
 
 After installing dependencies, unleash Mojo Jojo with:
 
@@ -78,22 +78,22 @@ streamlit run mojo.py
 
 Then open 👉 [http://localhost:8501](http://localhost:8501)
 
-Witness the **glory of MOJO the Scraper** in all his data-hoarding madness!
+Witness the**glory of MOJO the Scraper**in all his data-hoarding madness!
 
 ---
 
-## 🧠 Tips for Evil Data Scientists
+## Tips for Evil Data Scientists
 
-- ☠️ **Want ALL the tables?** Use “Auto-detect Tables” — *Mojo approves!*  
-- 🧠 **Need JS pages?** Enable JS Rendering for advanced mischief.  
-- 📅 **Scheduling evil deeds?** Automate scrapes in the “Schedule” tab.  
-- 🎩 **Export All The Things:** CSV, Excel, or JSON — no minions required.  
+-**Want ALL the tables?**Use “Auto-detect Tables” — *Mojo approves!*
+-**Need JS pages?**Enable JS Rendering for advanced mischief.
+-**Scheduling evil deeds?**Automate scrapes in the “Schedule” tab.
+-**Export All The Things:**CSV, Excel, or JSON — no minions required.
 
 ---
 
 
 
-> *A true genius at work... just like you!* 😎
+> *A true genius at work... just like you!*
 
 <p align="center">
   <img src="./img3.jfif" alt="Mojo Jojo Plotting" width="300">
@@ -101,14 +101,14 @@ Witness the **glory of MOJO the Scraper** in all his data-hoarding madness!
 
 ---
 
-## 🧩 Thing to consider 😁
+## Thing to consider
 
-> “If MOJO cannot scrape it... it is not worth scraping!”  
+> “If MOJO cannot scrape it... it is not worth scraping!”
 > — *Probably Mojo Jojo again, probably.*
 
 ---
 
-<h3 align="center">🐵Enjoy Scraping, You Glorious Villain!</h3>
+<h3 align="center">Enjoy Scraping, You Glorious Villain!</h3>
 
 <p align="center">
   <i>“MOJO! Mojo Jojo says: Go forth and scrape wisely!”</i>
@@ -116,33 +116,33 @@ Witness the **glory of MOJO the Scraper** in all his data-hoarding madness!
 
 ---
 
-## 🎯 Quick Start Guide
+## Quick Start Guide
 
-### 🪄 Option A: One-Click Launch (Easiest for Windows — No Terminal Needed!)
+### Option A: One-Click Launch (Easiest for Windows — No Terminal Needed!)
 1. Install **Python 3.10+** from [python.org](https://www.python.org/downloads/) *(tick **"Add python.exe to PATH"**)*.
-2. Click the green **Code** button above → **Download ZIP** and extract the folder.
+2. Click the green**Code**button above →**Download ZIP**and extract the folder.
 3. Double-click **`Start_Mojo.bat`** — MOJO sets up his secret lair automatically and opens straight in your browser at `http://localhost:8501`! 🐵✨
 
-### 💻 Option B: Terminal Setup
+### Option B: Terminal Setup
 
-1. **Clone the repo**
+1.**Clone the repo**
    ```bash
    git clone https://github.com/Salt73/Mojo-the-scraper.git
    cd Mojo-the-scraper
    ```
 
-2. **Install dependencies**
+2.**Install dependencies**
    ```bash
    pip install -r requirements.txt
    playwright install chromium
    ```
 
-3. **Run MOJO**
+3.**Run MOJO**
    ```bash
    streamlit run mojo.py
    ```
 
-4. **Start scraping!**
+4.**Start scraping!**
    - Enter a URL (try: `https://en.wikipedia.org/wiki/List_of_countries_by_population`)
    - Choose extraction method
    - Click "Start Scraping"
@@ -150,7 +150,7 @@ Witness the **glory of MOJO the Scraper** in all his data-hoarding madness!
 
 ---
 
-## 🔧 Advanced Features
+## Advanced Features
 
 ### Custom CSS Selectors
 Extract specific elements using CSS selectors:
@@ -175,7 +175,7 @@ Built-in visualization tools:
 ---
 
 <p align="center">
-  Made with 💚 (and a touch of villainy) by Mohammed Sultan 
+  Made with  (and a touch of villainy) by Mohammed Sultan
 </p>
 
 <p align="center">
