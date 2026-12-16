@@ -62,7 +62,8 @@ def _fetch_with_playwright_subprocess(url: str, user_agent: str, timeout_ms: int
         "sys.stdout.buffer.write(html.encode('utf-8'))\n"
     )
     payload = json.dumps({"url": url, "ua": user_agent, "timeout": timeout_ms})
-    try:
+
+    def _run() -> Tuple[Optional[str], Optional[str]]:
         proc = subprocess.run(
             [sys.executable, "-c", runner, payload],
             capture_output=True,
@@ -72,6 +73,23 @@ def _fetch_with_playwright_subprocess(url: str, user_agent: str, timeout_ms: int
             return proc.stdout.decode("utf-8", errors="replace"), None
         err = proc.stderr.decode("utf-8", errors="replace").strip() or f"Exit code {proc.returncode}"
         return None, err
+
+    try:
+        html, err = _run()
+        # First run on a fresh machine: the Chromium browser binary is not downloaded yet.
+        if err and ("Executable doesn't exist" in err or "playwright install" in err):
+            try:
+                subprocess.run(
+                    [sys.executable, "-m", "playwright", "install", "chromium"],
+                    capture_output=True,
+                    timeout=600,
+                )
+                html, err = _run()
+            except Exception as exc:
+                return None, f"Automatic 'playwright install chromium' failed: {exc}"
+        if err and len(err) > 300:
+            err = err[-300:]  # keep only the useful tail of long Playwright errors
+        return html, err
     except Exception as exc:
         return None, str(exc)
 
