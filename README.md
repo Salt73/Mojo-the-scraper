@@ -118,10 +118,17 @@ Witness the **glory of MOJO the Scraper** in all his data-hoarding madness!
 
 ## 🎯 Quick Start Guide
 
+### 🪄 Option A: One-Click Launch (Easiest for Windows — No Terminal Needed!)
+1. Install **Python 3.10+** from [python.org](https://www.python.org/downloads/) *(tick **"Add python.exe to PATH"**)*.
+2. Click the green **Code** button above → **Download ZIP** and extract the folder.
+3. Double-click **`Start_Mojo.bat`** — MOJO sets up his secret lair automatically and opens straight in your browser at `http://localhost:8501`! 🐵✨
+
+### 💻 Option B: Terminal Setup
+
 1. **Clone the repo**
    ```bash
-   git clone https://github.com/Salt73/mojo-the-scraper.git
-   cd mojo-the-scraper
+   git clone https://github.com/Salt73/Mojo-the-scraper.git
+   cd Mojo-the-scraper
    ```
 
 2. **Install dependencies**
